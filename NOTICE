@@ -1,0 +1,6 @@
+Waves · Spleeter FP16 · version 1
+Pretrained Spleeter 2-stem weights by Deezer Research (MIT).
+https://github.com/deezer/spleeter/blob/master/paper.md
+FP16 ONNX export by sherpa-onnx (Apache-2.0 conversion tooling).
+https://github.com/k2-fsa/sherpa-onnx/releases/tag/source-separation-models
+Waves repackaged the unchanged ONNX files with their license notices.
